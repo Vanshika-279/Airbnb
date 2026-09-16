@@ -1,0 +1,6 @@
+Cookies:
+________
+
+Web Cookies: HTTP Cookies are small blocks of data created by a 
+web server while a user is browsing a website and placed on the 
+users computer or other device by the users web browser.

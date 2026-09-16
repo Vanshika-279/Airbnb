@@ -1,0 +1,12 @@
+Connecting Login Route:
+_______________________
+
+How to check if user is logged in?
+
+req.isAuthenticated() //Passport method
+
+Login after SignUp:
+___________________
+
+Passport's login method automatically establishes a login session.
+We can invoke login to automatically login a user.

@@ -1,0 +1,12 @@
+Miscellaneous:
+______________
+
+Topics to cover:
+Express Router
+Cookies
+
+
+Express Router: These are ways to organize your Express application such that 
+our primary app.js file does not become bloated.
+
+const router=express.Router() // creates new router object

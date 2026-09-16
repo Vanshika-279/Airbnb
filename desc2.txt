@@ -1,0 +1,34 @@
+Validations are of 2 types:
+
+client side -> frontend -> new.ejs ->form validations
+server side -> database schema -> error handling
+
+Form Validations:
+_________________
+
+When we enter data in the form, the browser and/or the webserver
+will check the see that the data is in the correct format and within 
+the constaints set by the application.
+
+we dont want the browser to handle these required fields because
+each browser does it differently, so we use bootstrap
+
+Success and Failure Text:
+_________________________
+
+success text is like okay
+failure text is like validation fail
+
+Custom Error Handler:
+_____________________
+
+Custom WrapAsync:
+_________________
+
+Validations for Schema:
+_______________________
+
+u provide title, price, location for the listing
+writing like this for everything is difficult so we use joi
+joi defines schema and validates it -> server side validation
+

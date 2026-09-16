@@ -1,0 +1,31 @@
+It is an intermediary.
+
+Request -> Middleware -> Response
+
+in Express:
+___________
+ 
+Middleware in Express are functions that come into play
+after the server receives the request and before the 
+response is sent to the client
+
+Common middleware functions:
+____________________________
+
+methodOverride
+bodyParser
+express.static
+express.urlencoded
+
+app.use(express.urlencoded({ extended: true }));
+
+app.use(express.static(path.join(_dirname,"/public")));
+
+Properties:
+___________
+
+1) Every middleware can accesss req and response object
+
+2) Chaining is possible
+
+3) Sends a response 

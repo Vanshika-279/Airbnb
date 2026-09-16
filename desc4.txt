@@ -1,0 +1,61 @@
+Authentication:
+_______________
+
+It is the process of verifying who someone is.
+
+Authorization:
+______________
+
+It is a process of verifying what specific applications, files
+and data a user has access to.
+
+Storing Passwords:
+__________________
+
+We never store the passwords as it is. 
+We store their hashed form. 
+If database is hacked, everything is lost.
+Incase of login, ur enetred password is matched with the one 
+in database, if both hash functions are matched u will be accepted.
+
+Hashing:
+________
+
+For every input, there is a fixed output
+They are one-way functions, we cant get input from output
+For a different input, there is a different output but of same length
+Small changes in input should bring large changes in output.
+
+Modulo function is a one-way, say u got remainder 0 when 
+divided with 3, divisor can be any number, u cant guess.
+
+Salting:
+_______
+
+Password salting is a technique to protect passwords stored in databases
+by adding a string of 32 or more characters and then hashing them
+
+Reverse lookup table is used by hackers to hack passwords
+and to avoid this salting is done.
+
+We use Passport to do that here in our projects
+  
+ 
+Configuring Strategy:
+_____________________
+
+passport.initialize() -> A middleware that initializes passport.
+______________________
+
+
+passport.session()
+__________________
+
+A web application needs the ability to idetify users as they browse from page 
+to page. This series of requests and responses, 
+each associated with the same user, is known as a session.
+
+passport.use(new LocalStrategy(User.authenticate()))
+____________________________________________________
+
+ 

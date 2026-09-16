@@ -1,0 +1,73 @@
+Getting Started:
+________________
+
+Database setup
+REST Apis for CRUD
+ npm init -y
+npm i express
+npm i ejs
+npm i mongoose
+
+INITIALLY:
+__________
+
+const express=require("express");
+const app=express();
+const mongoose=require("mongoose");
+
+app.get("/",(req,res)=>{
+    console.log("hello world");
+    res.send("hello world");
+});
+
+app.listen(8080, ()=>{
+    console.log("server is running on port 8080");
+});
+
+THEN CREATE A DATABASE:
+_______________________
+
+const MONGO_URL="mongodb://127.0.0.1:27017/wanderlust";
+
+main().then(()=>{
+    console.log("Connected to DB");
+}).catch(err =>{
+    console.log(err);
+})
+
+async function main(){
+    await mongoose.connect(MONGO_URL);
+}
+
+Model:Listing ->place (apartment,flat,villa)
+_____________
+
+title           ->string 
+description     ->string
+image           ->URL
+price           ->name
+location        ->string
+country         ->string
+
+Initialize database:
+____________________
+
+INDEX ROUTE:
+____________
+GET/listings -> all listings
+
+
+EJS Mate:
+_________
+
+Package for Better templating 
+
+EJS-Mate is a layout system for EJS that lets you create a common template (boilerplate) 
+and reuse it across multiple pages.
+It puts each page's unique content inside the common layout using <%- body %>.
+
+In simple words:
+👉 EJS-Mate helps you avoid writing the same HTML structure again and again.
+
+Font awesome for icons and for that we have to incude font awsome cdn 
+ 

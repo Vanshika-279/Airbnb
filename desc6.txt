@@ -1,0 +1,63 @@
+MVC: Model,View,Controller
+
+Implement Design Pattern for Listings
+
+Image Upload:
+
+1) we cant send files currently
+2)mongodb accepts bson format which has a limit for evthing like imagge size, file size
+so theres a size limit
+
+-> We should make our form capable of sending files
+-> 3rd party service instead of mongodb to save our files
+then this 3rd party service gives a link accessed via drive
+-> save this link in mongo 
+
+we install multer in npm to handle multipart/form-data
+
+CloudSetup
+
+cloudinary
+
+.env file- to store our environment variables and credentials in key-value format
+
+Store Files:
+____________
+
+Multer Store Cloudinary
+
+npm i cloudinary multer-storage-cloudinary
+
+Geocoding:
+_________
+It is a process of converting addresses(like a street address)
+into geographic coordinates (like latitude and longitude)
+which u can use to place markers on a map, or position the map
+
+Storing Coordinates:
+____________________
+
+GeoJSON has inbuilt functionalities and libraries.
+
+Mongo Atlas:
+____________
+cloud Database service
+
+completely shifting our database online, to do that we use Mongo Atlas
+
+connect-mongo
+
+const store=MongoStore.create({
+    mongoUrl:DB_URL,
+    crypto:{
+        secret:"mysecretcode",
+    },
+    touchAfter: 24*3600, //for Lazy Update
+});
+
+Deployement:
+____________
+render, netlify, cyclic etc
+
+
+
