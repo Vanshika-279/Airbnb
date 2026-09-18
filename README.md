@@ -512,18 +512,6 @@ Wanderlust/
 
 The application uses environment variables to store sensitive configuration values.
 
-Create a `.env` file in the project root:
-
-```env
-ATLASDB_URL=your_mongodb_atlas_connection_string
-
-CLOUDINARY_CLOUD_NAME=your_cloudinary_cloud_name
-CLOUDINARY_KEY=your_cloudinary_api_key
-CLOUDINARY_SECRET=your_cloudinary_api_secret
-
-MAP_TOKEN=your_mapbox_token
-```
-
 ### ⚠️ Security
 
 Never upload your actual `.env` file or API credentials to GitHub.
@@ -643,26 +631,6 @@ https://wanderlust-2jld.onrender.com
 
 ---
 
-## 🔮 Future Improvements
-
-Possible future improvements include:
-
-- 🔎 Advanced search and filtering
-- 🏷️ Listing categories
-- ❤️ Wishlist functionality
-- 📅 Booking functionality
-- 💳 Payment integration
-- 📧 Email notifications
-- 👤 User profile pages
-- 🗺️ Advanced location-based search
-- 📱 Improved mobile responsiveness
-- 📄 Pagination
-- 🤖 Recommendation system
-- 👨‍💼 Admin dashboard
-- 🧪 Automated testing
-
----
-
 ## 🎓 Learning Outcomes
 
 This project provided practical experience in:
@@ -689,8 +657,6 @@ This project provided practical experience in:
 ---
 
 ## 👩‍💻 Author
-
-### Vanshika Chiratanagalla
 
 **B.Tech Computer Science and Engineering**
 
